@@ -1,0 +1,631 @@
+anio,mes,mes_num,tipo_asistencia,cantidad
+2018,Enero,1,Desperfectos mecanicos,1370.0
+2018,Enero,1,Problemas con neumaticos,403.0
+2018,Enero,1,Falta de combustible,214.0
+2018,Enero,1,Intervencion debido a eventos criticos,744.0
+2018,Enero,1,Orientacion al ciudadano sobre lugares y recorridos,1128.0
+2018,Enero,1,Otras asistencias viales,979.0
+2019,Enero,1,Desperfectos mecanicos,1622.0
+2019,Enero,1,Problemas con neumaticos,628.0
+2019,Enero,1,Falta de combustible,382.0
+2019,Enero,1,Intervencion debido a eventos criticos,927.0
+2019,Enero,1,Orientacion al ciudadano sobre lugares y recorridos,1471.0
+2019,Enero,1,Otras asistencias viales,1584.0
+2020,Enero,1,Desperfectos mecanicos,2618.0
+2020,Enero,1,Problemas con neumaticos,1149.0
+2020,Enero,1,Falta de combustible,595.0
+2020,Enero,1,Intervencion debido a eventos criticos,1645.0
+2020,Enero,1,Orientacion al ciudadano sobre lugares y recorridos,5280.0
+2020,Enero,1,Otras asistencias viales,3199.0
+2021,Enero,1,Desperfectos mecanicos,2261.0
+2021,Enero,1,Problemas con neumaticos,1103.0
+2021,Enero,1,Falta de combustible,768.0
+2021,Enero,1,Intervencion debido a eventos criticos,1374.0
+2021,Enero,1,Orientacion al ciudadano sobre lugares y recorridos,3476.0
+2021,Enero,1,Otras asistencias viales,4298.0
+2022,Enero,1,Desperfectos mecanicos,3062.0
+2022,Enero,1,Problemas con neumaticos,1442.0
+2022,Enero,1,Falta de combustible,888.0
+2022,Enero,1,Intervencion debido a eventos criticos,1227.0
+2022,Enero,1,Orientacion al ciudadano sobre lugares y recorridos,4422.0
+2022,Enero,1,Otras asistencias viales,5257.0
+2023,Enero,1,Desperfectos mecanicos,3875.0
+2023,Enero,1,Problemas con neumaticos,1186.0
+2023,Enero,1,Falta de combustible,894.0
+2023,Enero,1,Intervencion debido a eventos criticos,1083.0
+2023,Enero,1,Orientacion al ciudadano sobre lugares y recorridos,4473.0
+2023,Enero,1,Otras asistencias viales,5957.0
+2024,Enero,1,Desperfectos mecanicos,4389.0
+2024,Enero,1,Problemas con neumaticos,1756.0
+2024,Enero,1,Falta de combustible,1055.0
+2024,Enero,1,Intervencion debido a eventos criticos,1443.0
+2024,Enero,1,Orientacion al ciudadano sobre lugares y recorridos,12059.0
+2024,Enero,1,Otras asistencias viales,13547.0
+2025,Enero,1,Desperfectos mecanicos,4494.0
+2025,Enero,1,Problemas con neumaticos,1761.0
+2025,Enero,1,Falta de combustible,1042.0
+2025,Enero,1,Intervencion debido a eventos criticos,829.0
+2025,Enero,1,Orientacion al ciudadano sobre lugares y recorridos,38265.0
+2025,Enero,1,Otras asistencias viales,84832.0
+2026,Enero,1,Desperfectos mecanicos,6007.0
+2026,Enero,1,Problemas con neumaticos,2270.0
+2026,Enero,1,Falta de combustible,1323.0
+2026,Enero,1,Intervencion debido a eventos criticos,2202.0
+2026,Enero,1,Orientacion al ciudadano sobre lugares y recorridos,33427.0
+2026,Enero,1,Otras asistencias viales,91546.0
+2018,Febrero,2,Desperfectos mecanicos,1201.0
+2018,Febrero,2,Problemas con neumaticos,315.0
+2018,Febrero,2,Falta de combustible,218.0
+2018,Febrero,2,Intervencion debido a eventos criticos,613.0
+2018,Febrero,2,Orientacion al ciudadano sobre lugares y recorridos,1122.0
+2018,Febrero,2,Otras asistencias viales,976.0
+2019,Febrero,2,Desperfectos mecanicos,1595.0
+2019,Febrero,2,Problemas con neumaticos,512.0
+2019,Febrero,2,Falta de combustible,296.0
+2019,Febrero,2,Intervencion debido a eventos criticos,976.0
+2019,Febrero,2,Orientacion al ciudadano sobre lugares y recorridos,1358.0
+2019,Febrero,2,Otras asistencias viales,1273.0
+2020,Febrero,2,Desperfectos mecanicos,2354.0
+2020,Febrero,2,Problemas con neumaticos,957.0
+2020,Febrero,2,Falta de combustible,536.0
+2020,Febrero,2,Intervencion debido a eventos criticos,1526.0
+2020,Febrero,2,Orientacion al ciudadano sobre lugares y recorridos,4292.0
+2020,Febrero,2,Otras asistencias viales,2925.0
+2021,Febrero,2,Desperfectos mecanicos,2723.0
+2021,Febrero,2,Problemas con neumaticos,1213.0
+2021,Febrero,2,Falta de combustible,990.0
+2021,Febrero,2,Intervencion debido a eventos criticos,1736.0
+2021,Febrero,2,Orientacion al ciudadano sobre lugares y recorridos,3622.0
+2021,Febrero,2,Otras asistencias viales,4362.0
+2022,Febrero,2,Desperfectos mecanicos,3215.0
+2022,Febrero,2,Problemas con neumaticos,1175.0
+2022,Febrero,2,Falta de combustible,838.0
+2022,Febrero,2,Intervencion debido a eventos criticos,1179.0
+2022,Febrero,2,Orientacion al ciudadano sobre lugares y recorridos,4168.0
+2022,Febrero,2,Otras asistencias viales,5611.0
+2023,Febrero,2,Desperfectos mecanicos,3103.0
+2023,Febrero,2,Problemas con neumaticos,1228.0
+2023,Febrero,2,Falta de combustible,877.0
+2023,Febrero,2,Intervencion debido a eventos criticos,938.0
+2023,Febrero,2,Orientacion al ciudadano sobre lugares y recorridos,4229.0
+2023,Febrero,2,Otras asistencias viales,5342.0
+2024,Febrero,2,Desperfectos mecanicos,4287.0
+2024,Febrero,2,Problemas con neumaticos,1538.0
+2024,Febrero,2,Falta de combustible,1017.0
+2024,Febrero,2,Intervencion debido a eventos criticos,1236.0
+2024,Febrero,2,Orientacion al ciudadano sobre lugares y recorridos,13428.0
+2024,Febrero,2,Otras asistencias viales,15759.0
+2025,Febrero,2,Desperfectos mecanicos,4695.0
+2025,Febrero,2,Problemas con neumaticos,2051.0
+2025,Febrero,2,Falta de combustible,1073.0
+2025,Febrero,2,Intervencion debido a eventos criticos,660.0
+2025,Febrero,2,Orientacion al ciudadano sobre lugares y recorridos,29551.0
+2025,Febrero,2,Otras asistencias viales,76055.0
+2026,Febrero,2,Desperfectos mecanicos,3262.0
+2026,Febrero,2,Problemas con neumaticos,1682.0
+2026,Febrero,2,Falta de combustible,1409.0
+2026,Febrero,2,Intervencion debido a eventos criticos,1664.0
+2026,Febrero,2,Orientacion al ciudadano sobre lugares y recorridos,26675.0
+2026,Febrero,2,Otras asistencias viales,78100.0
+2018,Marzo,3,Desperfectos mecanicos,1400.0
+2018,Marzo,3,Problemas con neumaticos,364.0
+2018,Marzo,3,Falta de combustible,162.0
+2018,Marzo,3,Intervencion debido a eventos criticos,720.0
+2018,Marzo,3,Orientacion al ciudadano sobre lugares y recorridos,1366.0
+2018,Marzo,3,Otras asistencias viales,1387.0
+2019,Marzo,3,Desperfectos mecanicos,2088.0
+2019,Marzo,3,Problemas con neumaticos,494.0
+2019,Marzo,3,Falta de combustible,327.0
+2019,Marzo,3,Intervencion debido a eventos criticos,1002.0
+2019,Marzo,3,Orientacion al ciudadano sobre lugares y recorridos,1785.0
+2019,Marzo,3,Otras asistencias viales,1165.0
+2020,Marzo,3,Desperfectos mecanicos,1549.0
+2020,Marzo,3,Problemas con neumaticos,596.0
+2020,Marzo,3,Falta de combustible,306.0
+2020,Marzo,3,Intervencion debido a eventos criticos,1161.0
+2020,Marzo,3,Orientacion al ciudadano sobre lugares y recorridos,3310.0
+2020,Marzo,3,Otras asistencias viales,2013.0
+2021,Marzo,3,Desperfectos mecanicos,3686.0
+2021,Marzo,3,Problemas con neumaticos,1410.0
+2021,Marzo,3,Falta de combustible,1104.0
+2021,Marzo,3,Intervencion debido a eventos criticos,2012.0
+2021,Marzo,3,Orientacion al ciudadano sobre lugares y recorridos,5465.0
+2021,Marzo,3,Otras asistencias viales,5918.0
+2022,Marzo,3,Desperfectos mecanicos,3723.0
+2022,Marzo,3,Problemas con neumaticos,1341.0
+2022,Marzo,3,Falta de combustible,767.0
+2022,Marzo,3,Intervencion debido a eventos criticos,1178.0
+2022,Marzo,3,Orientacion al ciudadano sobre lugares y recorridos,4068.0
+2022,Marzo,3,Otras asistencias viales,5768.0
+2023,Marzo,3,Desperfectos mecanicos,3362.0
+2023,Marzo,3,Problemas con neumaticos,1273.0
+2023,Marzo,3,Falta de combustible,1048.0
+2023,Marzo,3,Intervencion debido a eventos criticos,980.0
+2023,Marzo,3,Orientacion al ciudadano sobre lugares y recorridos,4148.0
+2023,Marzo,3,Otras asistencias viales,5986.0
+2024,Marzo,3,Desperfectos mecanicos,4512.0
+2024,Marzo,3,Problemas con neumaticos,1754.0
+2024,Marzo,3,Falta de combustible,1118.0
+2024,Marzo,3,Intervencion debido a eventos criticos,1322.0
+2024,Marzo,3,Orientacion al ciudadano sobre lugares y recorridos,20422.0
+2024,Marzo,3,Otras asistencias viales,30250.0
+2025,Marzo,3,Desperfectos mecanicos,5255.0
+2025,Marzo,3,Problemas con neumaticos,2104.0
+2025,Marzo,3,Falta de combustible,1172.0
+2025,Marzo,3,Intervencion debido a eventos criticos,691.0
+2025,Marzo,3,Orientacion al ciudadano sobre lugares y recorridos,35581.0
+2025,Marzo,3,Otras asistencias viales,77491.0
+2026,Marzo,3,Desperfectos mecanicos,3829.0
+2026,Marzo,3,Problemas con neumaticos,2289.0
+2026,Marzo,3,Falta de combustible,1747.0
+2026,Marzo,3,Intervencion debido a eventos criticos,1527.0
+2026,Marzo,3,Orientacion al ciudadano sobre lugares y recorridos,34439.0
+2026,Marzo,3,Otras asistencias viales,99771.0
+2018,Abril,4,Desperfectos mecanicos,1281.0
+2018,Abril,4,Problemas con neumaticos,339.0
+2018,Abril,4,Falta de combustible,163.0
+2018,Abril,4,Intervencion debido a eventos criticos,747.0
+2018,Abril,4,Orientacion al ciudadano sobre lugares y recorridos,1138.0
+2018,Abril,4,Otras asistencias viales,1407.0
+2019,Abril,4,Desperfectos mecanicos,1899.0
+2019,Abril,4,Problemas con neumaticos,656.0
+2019,Abril,4,Falta de combustible,232.0
+2019,Abril,4,Intervencion debido a eventos criticos,712.0
+2019,Abril,4,Orientacion al ciudadano sobre lugares y recorridos,2285.0
+2019,Abril,4,Otras asistencias viales,1023.0
+2020,Abril,4,Desperfectos mecanicos,118.0
+2020,Abril,4,Problemas con neumaticos,54.0
+2020,Abril,4,Falta de combustible,4.0
+2020,Abril,4,Intervencion debido a eventos criticos,591.0
+2020,Abril,4,Orientacion al ciudadano sobre lugares y recorridos,1457.0
+2020,Abril,4,Otras asistencias viales,747.0
+2021,Abril,4,Desperfectos mecanicos,2817.0
+2021,Abril,4,Problemas con neumaticos,1334.0
+2021,Abril,4,Falta de combustible,1015.0
+2021,Abril,4,Intervencion debido a eventos criticos,1659.0
+2021,Abril,4,Orientacion al ciudadano sobre lugares y recorridos,8471.0
+2021,Abril,4,Otras asistencias viales,6089.0
+2022,Abril,4,Desperfectos mecanicos,3503.0
+2022,Abril,4,Problemas con neumaticos,1216.0
+2022,Abril,4,Falta de combustible,871.0
+2022,Abril,4,Intervencion debido a eventos criticos,992.0
+2022,Abril,4,Orientacion al ciudadano sobre lugares y recorridos,4021.0
+2022,Abril,4,Otras asistencias viales,4713.0
+2023,Abril,4,Desperfectos mecanicos,3511.0
+2023,Abril,4,Problemas con neumaticos,1111.0
+2023,Abril,4,Falta de combustible,896.0
+2023,Abril,4,Intervencion debido a eventos criticos,1211.0
+2023,Abril,4,Orientacion al ciudadano sobre lugares y recorridos,4280.0
+2023,Abril,4,Otras asistencias viales,5780.0
+2024,Abril,4,Desperfectos mecanicos,4225.0
+2024,Abril,4,Problemas con neumaticos,1750.0
+2024,Abril,4,Falta de combustible,1268.0
+2024,Abril,4,Intervencion debido a eventos criticos,1420.0
+2024,Abril,4,Orientacion al ciudadano sobre lugares y recorridos,19486.0
+2024,Abril,4,Otras asistencias viales,38916.0
+2025,Abril,4,Desperfectos mecanicos,4012.0
+2025,Abril,4,Problemas con neumaticos,1770.0
+2025,Abril,4,Falta de combustible,1378.0
+2025,Abril,4,Intervencion debido a eventos criticos,802.0
+2025,Abril,4,Orientacion al ciudadano sobre lugares y recorridos,35209.0
+2025,Abril,4,Otras asistencias viales,85974.0
+2026,Abril,4,Desperfectos mecanicos,3925.0
+2026,Abril,4,Problemas con neumaticos,2310.0
+2026,Abril,4,Falta de combustible,1813.0
+2026,Abril,4,Intervencion debido a eventos criticos,1639.0
+2026,Abril,4,Orientacion al ciudadano sobre lugares y recorridos,46546.0
+2026,Abril,4,Otras asistencias viales,108190.0
+2018,Mayo,5,Desperfectos mecanicos,1045.0
+2018,Mayo,5,Problemas con neumaticos,378.0
+2018,Mayo,5,Falta de combustible,222.0
+2018,Mayo,5,Intervencion debido a eventos criticos,604.0
+2018,Mayo,5,Orientacion al ciudadano sobre lugares y recorridos,1103.0
+2018,Mayo,5,Otras asistencias viales,1514.0
+2019,Mayo,5,Desperfectos mecanicos,1825.0
+2019,Mayo,5,Problemas con neumaticos,651.0
+2019,Mayo,5,Falta de combustible,367.0
+2019,Mayo,5,Intervencion debido a eventos criticos,1014.0
+2019,Mayo,5,Orientacion al ciudadano sobre lugares y recorridos,2433.0
+2019,Mayo,5,Otras asistencias viales,2132.0
+2020,Mayo,5,Desperfectos mecanicos,462.0
+2020,Mayo,5,Problemas con neumaticos,141.0
+2020,Mayo,5,Falta de combustible,70.0
+2020,Mayo,5,Intervencion debido a eventos criticos,703.0
+2020,Mayo,5,Orientacion al ciudadano sobre lugares y recorridos,2150.0
+2020,Mayo,5,Otras asistencias viales,971.0
+2021,Mayo,5,Desperfectos mecanicos,2895.0
+2021,Mayo,5,Problemas con neumaticos,1445.0
+2021,Mayo,5,Falta de combustible,996.0
+2021,Mayo,5,Intervencion debido a eventos criticos,1475.0
+2021,Mayo,5,Orientacion al ciudadano sobre lugares y recorridos,5170.0
+2021,Mayo,5,Otras asistencias viales,5935.0
+2022,Mayo,5,Desperfectos mecanicos,3976.0
+2022,Mayo,5,Problemas con neumaticos,1275.0
+2022,Mayo,5,Falta de combustible,956.0
+2022,Mayo,5,Intervencion debido a eventos criticos,1103.0
+2022,Mayo,5,Orientacion al ciudadano sobre lugares y recorridos,4774.0
+2022,Mayo,5,Otras asistencias viales,5165.0
+2023,Mayo,5,Desperfectos mecanicos,3993.0
+2023,Mayo,5,Problemas con neumaticos,1227.0
+2023,Mayo,5,Falta de combustible,852.0
+2023,Mayo,5,Intervencion debido a eventos criticos,1190.0
+2023,Mayo,5,Orientacion al ciudadano sobre lugares y recorridos,4241.0
+2023,Mayo,5,Otras asistencias viales,5940.0
+2024,Mayo,5,Desperfectos mecanicos,3443.0
+2024,Mayo,5,Problemas con neumaticos,1862.0
+2024,Mayo,5,Falta de combustible,1613.0
+2024,Mayo,5,Intervencion debido a eventos criticos,725.0
+2024,Mayo,5,Orientacion al ciudadano sobre lugares y recorridos,20861.0
+2024,Mayo,5,Otras asistencias viales,42480.0
+2025,Mayo,5,Desperfectos mecanicos,4237.0
+2025,Mayo,5,Problemas con neumaticos,1738.0
+2025,Mayo,5,Falta de combustible,1235.0
+2025,Mayo,5,Intervencion debido a eventos criticos,771.0
+2025,Mayo,5,Orientacion al ciudadano sobre lugares y recorridos,36793.0
+2025,Mayo,5,Otras asistencias viales,77496.0
+2026,Mayo,5,Desperfectos mecanicos,3971.0
+2026,Mayo,5,Problemas con neumaticos,2113.0
+2026,Mayo,5,Falta de combustible,1820.0
+2026,Mayo,5,Intervencion debido a eventos criticos,1876.0
+2026,Mayo,5,Orientacion al ciudadano sobre lugares y recorridos,43328.0
+2026,Mayo,5,Otras asistencias viales,97990.0
+2018,Junio,6,Desperfectos mecanicos,1018.0
+2018,Junio,6,Problemas con neumaticos,397.0
+2018,Junio,6,Falta de combustible,120.0
+2018,Junio,6,Intervencion debido a eventos criticos,742.0
+2018,Junio,6,Orientacion al ciudadano sobre lugares y recorridos,946.0
+2018,Junio,6,Otras asistencias viales,1736.0
+2019,Junio,6,Desperfectos mecanicos,2228.0
+2019,Junio,6,Problemas con neumaticos,629.0
+2019,Junio,6,Falta de combustible,277.0
+2019,Junio,6,Intervencion debido a eventos criticos,1357.0
+2019,Junio,6,Orientacion al ciudadano sobre lugares y recorridos,2591.0
+2019,Junio,6,Otras asistencias viales,3669.0
+2020,Junio,6,Desperfectos mecanicos,1405.0
+2020,Junio,6,Problemas con neumaticos,632.0
+2020,Junio,6,Falta de combustible,513.0
+2020,Junio,6,Intervencion debido a eventos criticos,801.0
+2020,Junio,6,Orientacion al ciudadano sobre lugares y recorridos,2370.0
+2020,Junio,6,Otras asistencias viales,2226.0
+2021,Junio,6,Desperfectos mecanicos,2812.0
+2021,Junio,6,Problemas con neumaticos,1547.0
+2021,Junio,6,Falta de combustible,1083.0
+2021,Junio,6,Intervencion debido a eventos criticos,1480.0
+2021,Junio,6,Orientacion al ciudadano sobre lugares y recorridos,4408.0
+2021,Junio,6,Otras asistencias viales,6082.0
+2022,Junio,6,Desperfectos mecanicos,3747.0
+2022,Junio,6,Problemas con neumaticos,1511.0
+2022,Junio,6,Falta de combustible,979.0
+2022,Junio,6,Intervencion debido a eventos criticos,1026.0
+2022,Junio,6,Orientacion al ciudadano sobre lugares y recorridos,4333.0
+2022,Junio,6,Otras asistencias viales,4370.0
+2023,Junio,6,Desperfectos mecanicos,3438.0
+2023,Junio,6,Problemas con neumaticos,1230.0
+2023,Junio,6,Falta de combustible,972.0
+2023,Junio,6,Intervencion debido a eventos criticos,1113.0
+2023,Junio,6,Orientacion al ciudadano sobre lugares y recorridos,3800.0
+2023,Junio,6,Otras asistencias viales,5442.0
+2024,Junio,6,Desperfectos mecanicos,4480.0
+2024,Junio,6,Problemas con neumaticos,1892.0
+2024,Junio,6,Falta de combustible,1689.0
+2024,Junio,6,Intervencion debido a eventos criticos,688.0
+2024,Junio,6,Orientacion al ciudadano sobre lugares y recorridos,21889.0
+2024,Junio,6,Otras asistencias viales,41255.0
+2025,Junio,6,Desperfectos mecanicos,4050.0
+2025,Junio,6,Problemas con neumaticos,1573.0
+2025,Junio,6,Falta de combustible,1071.0
+2025,Junio,6,Intervencion debido a eventos criticos,715.0
+2025,Junio,6,Orientacion al ciudadano sobre lugares y recorridos,37067.0
+2025,Junio,6,Otras asistencias viales,68842.0
+2026,Junio,6,Desperfectos mecanicos,3047.0
+2026,Junio,6,Problemas con neumaticos,2021.0
+2026,Junio,6,Falta de combustible,1870.0
+2026,Junio,6,Intervencion debido a eventos criticos,1975.0
+2026,Junio,6,Orientacion al ciudadano sobre lugares y recorridos,37351.0
+2026,Junio,6,Otras asistencias viales,104501.0
+2018,Julio,7,Desperfectos mecanicos,1076.0
+2018,Julio,7,Problemas con neumaticos,376.0
+2018,Julio,7,Falta de combustible,81.0
+2018,Julio,7,Intervencion debido a eventos criticos,734.0
+2018,Julio,7,Orientacion al ciudadano sobre lugares y recorridos,1088.0
+2018,Julio,7,Otras asistencias viales,1627.0
+2019,Julio,7,Desperfectos mecanicos,2370.0
+2019,Julio,7,Problemas con neumaticos,873.0
+2019,Julio,7,Falta de combustible,493.0
+2019,Julio,7,Intervencion debido a eventos criticos,1668.0
+2019,Julio,7,Orientacion al ciudadano sobre lugares y recorridos,2644.0
+2019,Julio,7,Otras asistencias viales,4707.0
+2020,Julio,7,Desperfectos mecanicos,1240.0
+2020,Julio,7,Problemas con neumaticos,739.0
+2020,Julio,7,Falta de combustible,598.0
+2020,Julio,7,Intervencion debido a eventos criticos,1131.0
+2020,Julio,7,Orientacion al ciudadano sobre lugares y recorridos,2708.0
+2020,Julio,7,Otras asistencias viales,2918.0
+2021,Julio,7,Desperfectos mecanicos,3666.0
+2021,Julio,7,Problemas con neumaticos,1875.0
+2021,Julio,7,Falta de combustible,1081.0
+2021,Julio,7,Intervencion debido a eventos criticos,1620.0
+2021,Julio,7,Orientacion al ciudadano sobre lugares y recorridos,4990.0
+2021,Julio,7,Otras asistencias viales,6506.0
+2022,Julio,7,Desperfectos mecanicos,3799.0
+2022,Julio,7,Problemas con neumaticos,1348.0
+2022,Julio,7,Falta de combustible,1168.0
+2022,Julio,7,Intervencion debido a eventos criticos,1076.0
+2022,Julio,7,Orientacion al ciudadano sobre lugares y recorridos,4335.0
+2022,Julio,7,Otras asistencias viales,5650.0
+2023,Julio,7,Desperfectos mecanicos,4060.0
+2023,Julio,7,Problemas con neumaticos,1347.0
+2023,Julio,7,Falta de combustible,986.0
+2023,Julio,7,Intervencion debido a eventos criticos,1145.0
+2023,Julio,7,Orientacion al ciudadano sobre lugares y recorridos,4512.0
+2023,Julio,7,Otras asistencias viales,5352.0
+2024,Julio,7,Desperfectos mecanicos,3859.0
+2024,Julio,7,Problemas con neumaticos,2121.0
+2024,Julio,7,Falta de combustible,2048.0
+2024,Julio,7,Intervencion debido a eventos criticos,1033.0
+2024,Julio,7,Orientacion al ciudadano sobre lugares y recorridos,22880.0
+2024,Julio,7,Otras asistencias viales,48467.0
+2025,Julio,7,Desperfectos mecanicos,3486.0
+2025,Julio,7,Problemas con neumaticos,1757.0
+2025,Julio,7,Falta de combustible,1354.0
+2025,Julio,7,Intervencion debido a eventos criticos,853.0
+2025,Julio,7,Orientacion al ciudadano sobre lugares y recorridos,35405.0
+2025,Julio,7,Otras asistencias viales,69666.0
+2026,Julio,7,Desperfectos mecanicos,2851.0
+2026,Julio,7,Problemas con neumaticos,2216.0
+2026,Julio,7,Falta de combustible,1955.0
+2026,Julio,7,Intervencion debido a eventos criticos,1997.0
+2026,Julio,7,Orientacion al ciudadano sobre lugares y recorridos,40654.0
+2026,Julio,7,Otras asistencias viales,108265.0
+2018,Agosto,8,Desperfectos mecanicos,1080.0
+2018,Agosto,8,Problemas con neumaticos,382.0
+2018,Agosto,8,Falta de combustible,77.0
+2018,Agosto,8,Intervencion debido a eventos criticos,894.0
+2018,Agosto,8,Orientacion al ciudadano sobre lugares y recorridos,1108.0
+2018,Agosto,8,Otras asistencias viales,1778.0
+2019,Agosto,8,Desperfectos mecanicos,2468.0
+2019,Agosto,8,Problemas con neumaticos,730.0
+2019,Agosto,8,Falta de combustible,283.0
+2019,Agosto,8,Intervencion debido a eventos criticos,1277.0
+2019,Agosto,8,Orientacion al ciudadano sobre lugares y recorridos,3201.0
+2019,Agosto,8,Otras asistencias viales,3910.0
+2020,Agosto,8,Desperfectos mecanicos,1432.0
+2020,Agosto,8,Problemas con neumaticos,792.0
+2020,Agosto,8,Falta de combustible,558.0
+2020,Agosto,8,Intervencion debido a eventos criticos,1251.0
+2020,Agosto,8,Orientacion al ciudadano sobre lugares y recorridos,3064.0
+2020,Agosto,8,Otras asistencias viales,3416.0
+2021,Agosto,8,Desperfectos mecanicos,2900.0
+2021,Agosto,8,Problemas con neumaticos,1547.0
+2021,Agosto,8,Falta de combustible,1046.0
+2021,Agosto,8,Intervencion debido a eventos criticos,1560.0
+2021,Agosto,8,Orientacion al ciudadano sobre lugares y recorridos,5161.0
+2021,Agosto,8,Otras asistencias viales,6016.0
+2022,Agosto,8,Desperfectos mecanicos,2741.0
+2022,Agosto,8,Problemas con neumaticos,1693.0
+2022,Agosto,8,Falta de combustible,1559.0
+2022,Agosto,8,Intervencion debido a eventos criticos,1115.0
+2022,Agosto,8,Orientacion al ciudadano sobre lugares y recorridos,5113.0
+2022,Agosto,8,Otras asistencias viales,7530.0
+2023,Agosto,8,Desperfectos mecanicos,2798.0
+2023,Agosto,8,Problemas con neumaticos,1504.0
+2023,Agosto,8,Falta de combustible,1059.0
+2023,Agosto,8,Intervencion debido a eventos criticos,975.0
+2023,Agosto,8,Orientacion al ciudadano sobre lugares y recorridos,4364.0
+2023,Agosto,8,Otras asistencias viales,6295.0
+2024,Agosto,8,Desperfectos mecanicos,4469.0
+2024,Agosto,8,Problemas con neumaticos,1947.0
+2024,Agosto,8,Falta de combustible,1839.0
+2024,Agosto,8,Intervencion debido a eventos criticos,1373.0
+2024,Agosto,8,Orientacion al ciudadano sobre lugares y recorridos,24935.0
+2024,Agosto,8,Otras asistencias viales,52557.0
+2025,Agosto,8,Desperfectos mecanicos,2850.0
+2025,Agosto,8,Problemas con neumaticos,1962.0
+2025,Agosto,8,Falta de combustible,1500.0
+2025,Agosto,8,Intervencion debido a eventos criticos,1282.0
+2025,Agosto,8,Orientacion al ciudadano sobre lugares y recorridos,38260.0
+2025,Agosto,8,Otras asistencias viales,71678.0
+2026,Agosto,8,Desperfectos mecanicos,2631.0
+2026,Agosto,8,Problemas con neumaticos,1903.0
+2026,Agosto,8,Falta de combustible,1807.0
+2026,Agosto,8,Intervencion debido a eventos criticos,2190.0
+2026,Agosto,8,Orientacion al ciudadano sobre lugares y recorridos,38735.0
+2026,Agosto,8,Otras asistencias viales,107288.0
+2018,Septiembre,9,Desperfectos mecanicos,1423.0
+2018,Septiembre,9,Problemas con neumaticos,428.0
+2018,Septiembre,9,Falta de combustible,257.0
+2018,Septiembre,9,Intervencion debido a eventos criticos,927.0
+2018,Septiembre,9,Orientacion al ciudadano sobre lugares y recorridos,1773.0
+2018,Septiembre,9,Otras asistencias viales,1829.0
+2019,Septiembre,9,Desperfectos mecanicos,2388.0
+2019,Septiembre,9,Problemas con neumaticos,930.0
+2019,Septiembre,9,Falta de combustible,365.0
+2019,Septiembre,9,Intervencion debido a eventos criticos,1298.0
+2019,Septiembre,9,Orientacion al ciudadano sobre lugares y recorridos,3369.0
+2019,Septiembre,9,Otras asistencias viales,4209.0
+2020,Septiembre,9,Desperfectos mecanicos,1605.0
+2020,Septiembre,9,Problemas con neumaticos,882.0
+2020,Septiembre,9,Falta de combustible,817.0
+2020,Septiembre,9,Intervencion debido a eventos criticos,1207.0
+2020,Septiembre,9,Orientacion al ciudadano sobre lugares y recorridos,3138.0
+2020,Septiembre,9,Otras asistencias viales,3594.0
+2021,Septiembre,9,Desperfectos mecanicos,3160.0
+2021,Septiembre,9,Problemas con neumaticos,1523.0
+2021,Septiembre,9,Falta de combustible,875.0
+2021,Septiembre,9,Intervencion debido a eventos criticos,1699.0
+2021,Septiembre,9,Orientacion al ciudadano sobre lugares y recorridos,5734.0
+2021,Septiembre,9,Otras asistencias viales,6751.0
+2022,Septiembre,9,Desperfectos mecanicos,3297.0
+2022,Septiembre,9,Problemas con neumaticos,1799.0
+2022,Septiembre,9,Falta de combustible,1364.0
+2022,Septiembre,9,Intervencion debido a eventos criticos,1007.0
+2022,Septiembre,9,Orientacion al ciudadano sobre lugares y recorridos,4606.0
+2022,Septiembre,9,Otras asistencias viales,5671.0
+2023,Septiembre,9,Desperfectos mecanicos,2864.0
+2023,Septiembre,9,Problemas con neumaticos,1558.0
+2023,Septiembre,9,Falta de combustible,1147.0
+2023,Septiembre,9,Intervencion debido a eventos criticos,1101.0
+2023,Septiembre,9,Orientacion al ciudadano sobre lugares y recorridos,4518.0
+2023,Septiembre,9,Otras asistencias viales,6083.0
+2024,Septiembre,9,Desperfectos mecanicos,4808.0
+2024,Septiembre,9,Problemas con neumaticos,2032.0
+2024,Septiembre,9,Falta de combustible,2038.0
+2024,Septiembre,9,Intervencion debido a eventos criticos,938.0
+2024,Septiembre,9,Orientacion al ciudadano sobre lugares y recorridos,25653.0
+2024,Septiembre,9,Otras asistencias viales,58355.0
+2025,Septiembre,9,Desperfectos mecanicos,2751.0
+2025,Septiembre,9,Problemas con neumaticos,1699.0
+2025,Septiembre,9,Falta de combustible,1338.0
+2025,Septiembre,9,Intervencion debido a eventos criticos,834.0
+2025,Septiembre,9,Orientacion al ciudadano sobre lugares y recorridos,35015.0
+2025,Septiembre,9,Otras asistencias viales,61649.0
+2026,Septiembre,9,Desperfectos mecanicos,2946.0
+2026,Septiembre,9,Problemas con neumaticos,1922.0
+2026,Septiembre,9,Falta de combustible,1709.0
+2026,Septiembre,9,Intervencion debido a eventos criticos,2259.0
+2026,Septiembre,9,Orientacion al ciudadano sobre lugares y recorridos,36857.0
+2026,Septiembre,9,Otras asistencias viales,114894.0
+2018,Octubre,10,Desperfectos mecanicos,1422.0
+2018,Octubre,10,Problemas con neumaticos,486.0
+2018,Octubre,10,Falta de combustible,208.0
+2018,Octubre,10,Intervencion debido a eventos criticos,1005.0
+2018,Octubre,10,Orientacion al ciudadano sobre lugares y recorridos,1416.0
+2018,Octubre,10,Otras asistencias viales,1964.0
+2019,Octubre,10,Desperfectos mecanicos,1719.0
+2019,Octubre,10,Problemas con neumaticos,764.0
+2019,Octubre,10,Falta de combustible,294.0
+2019,Octubre,10,Intervencion debido a eventos criticos,1123.0
+2019,Octubre,10,Orientacion al ciudadano sobre lugares y recorridos,2207.0
+2019,Octubre,10,Otras asistencias viales,4118.0
+2020,Octubre,10,Desperfectos mecanicos,1911.0
+2020,Octubre,10,Problemas con neumaticos,1031.0
+2020,Octubre,10,Falta de combustible,741.0
+2020,Octubre,10,Intervencion debido a eventos criticos,1316.0
+2020,Octubre,10,Orientacion al ciudadano sobre lugares y recorridos,4014.0
+2020,Octubre,10,Otras asistencias viales,4393.0
+2021,Octubre,10,Desperfectos mecanicos,2330.0
+2021,Octubre,10,Problemas con neumaticos,1380.0
+2021,Octubre,10,Falta de combustible,1015.0
+2021,Octubre,10,Intervencion debido a eventos criticos,1052.0
+2021,Octubre,10,Orientacion al ciudadano sobre lugares y recorridos,4318.0
+2021,Octubre,10,Otras asistencias viales,6143.0
+2022,Octubre,10,Desperfectos mecanicos,3184.0
+2022,Octubre,10,Problemas con neumaticos,1666.0
+2022,Octubre,10,Falta de combustible,1329.0
+2022,Octubre,10,Intervencion debido a eventos criticos,1156.0
+2022,Octubre,10,Orientacion al ciudadano sobre lugares y recorridos,4696.0
+2022,Octubre,10,Otras asistencias viales,6094.0
+2023,Octubre,10,Desperfectos mecanicos,3885.0
+2023,Octubre,10,Problemas con neumaticos,1323.0
+2023,Octubre,10,Falta de combustible,1153.0
+2023,Octubre,10,Intervencion debido a eventos criticos,1106.0
+2023,Octubre,10,Orientacion al ciudadano sobre lugares y recorridos,6304.0
+2023,Octubre,10,Otras asistencias viales,8308.0
+2024,Octubre,10,Desperfectos mecanicos,4351.0
+2024,Octubre,10,Problemas con neumaticos,2272.0
+2024,Octubre,10,Falta de combustible,2165.0
+2024,Octubre,10,Intervencion debido a eventos criticos,933.0
+2024,Octubre,10,Orientacion al ciudadano sobre lugares y recorridos,29941.0
+2024,Octubre,10,Otras asistencias viales,65945.0
+2025,Octubre,10,Desperfectos mecanicos,2763.0
+2025,Octubre,10,Problemas con neumaticos,1606.0
+2025,Octubre,10,Falta de combustible,1304.0
+2025,Octubre,10,Intervencion debido a eventos criticos,703.0
+2025,Octubre,10,Orientacion al ciudadano sobre lugares y recorridos,39610.0
+2025,Octubre,10,Otras asistencias viales,66480.0
+2018,Noviembre,11,Desperfectos mecanicos,1171.0
+2018,Noviembre,11,Problemas con neumaticos,401.0
+2018,Noviembre,11,Falta de combustible,260.0
+2018,Noviembre,11,Intervencion debido a eventos criticos,846.0
+2018,Noviembre,11,Orientacion al ciudadano sobre lugares y recorridos,1464.0
+2018,Noviembre,11,Otras asistencias viales,1751.0
+2019,Noviembre,11,Desperfectos mecanicos,2422.0
+2019,Noviembre,11,Problemas con neumaticos,1148.0
+2019,Noviembre,11,Falta de combustible,447.0
+2019,Noviembre,11,Intervencion debido a eventos criticos,1239.0
+2019,Noviembre,11,Orientacion al ciudadano sobre lugares y recorridos,2558.0
+2019,Noviembre,11,Otras asistencias viales,3820.0
+2020,Noviembre,11,Desperfectos mecanicos,2246.0
+2020,Noviembre,11,Problemas con neumaticos,1443.0
+2020,Noviembre,11,Falta de combustible,851.0
+2020,Noviembre,11,Intervencion debido a eventos criticos,1630.0
+2020,Noviembre,11,Orientacion al ciudadano sobre lugares y recorridos,3727.0
+2020,Noviembre,11,Otras asistencias viales,4268.0
+2021,Noviembre,11,Desperfectos mecanicos,2541.0
+2021,Noviembre,11,Problemas con neumaticos,1585.0
+2021,Noviembre,11,Falta de combustible,1108.0
+2021,Noviembre,11,Intervencion debido a eventos criticos,1030.0
+2021,Noviembre,11,Orientacion al ciudadano sobre lugares y recorridos,4105.0
+2021,Noviembre,11,Otras asistencias viales,5591.0
+2022,Noviembre,11,Desperfectos mecanicos,3539.0
+2022,Noviembre,11,Problemas con neumaticos,1473.0
+2022,Noviembre,11,Falta de combustible,1180.0
+2022,Noviembre,11,Intervencion debido a eventos criticos,1021.0
+2022,Noviembre,11,Orientacion al ciudadano sobre lugares y recorridos,4753.0
+2022,Noviembre,11,Otras asistencias viales,6110.0
+2023,Noviembre,11,Desperfectos mecanicos,4017.0
+2023,Noviembre,11,Problemas con neumaticos,1367.0
+2023,Noviembre,11,Falta de combustible,1160.0
+2023,Noviembre,11,Intervencion debido a eventos criticos,1134.0
+2023,Noviembre,11,Orientacion al ciudadano sobre lugares y recorridos,6958.0
+2023,Noviembre,11,Otras asistencias viales,9565.0
+2024,Noviembre,11,Desperfectos mecanicos,4128.0
+2024,Noviembre,11,Problemas con neumaticos,1945.0
+2024,Noviembre,11,Falta de combustible,2125.0
+2024,Noviembre,11,Intervencion debido a eventos criticos,671.0
+2024,Noviembre,11,Orientacion al ciudadano sobre lugares y recorridos,29620.0
+2024,Noviembre,11,Otras asistencias viales,61007.0
+2025,Noviembre,11,Desperfectos mecanicos,2399.0
+2025,Noviembre,11,Problemas con neumaticos,1580.0
+2025,Noviembre,11,Falta de combustible,1374.0
+2025,Noviembre,11,Intervencion debido a eventos criticos,921.0
+2025,Noviembre,11,Orientacion al ciudadano sobre lugares y recorridos,38297.0
+2025,Noviembre,11,Otras asistencias viales,63554.0
+2018,Diciembre,12,Desperfectos mecanicos,1685.0
+2018,Diciembre,12,Problemas con neumaticos,635.0
+2018,Diciembre,12,Falta de combustible,308.0
+2018,Diciembre,12,Intervencion debido a eventos criticos,1327.0
+2018,Diciembre,12,Orientacion al ciudadano sobre lugares y recorridos,1513.0
+2018,Diciembre,12,Otras asistencias viales,1488.0
+2019,Diciembre,12,Desperfectos mecanicos,3026.0
+2019,Diciembre,12,Problemas con neumaticos,1336.0
+2019,Diciembre,12,Falta de combustible,637.0
+2019,Diciembre,12,Intervencion debido a eventos criticos,2077.0
+2019,Diciembre,12,Orientacion al ciudadano sobre lugares y recorridos,4139.0
+2019,Diciembre,12,Otras asistencias viales,3493.0
+2020,Diciembre,12,Desperfectos mecanicos,2467.0
+2020,Diciembre,12,Problemas con neumaticos,1368.0
+2020,Diciembre,12,Falta de combustible,831.0
+2020,Diciembre,12,Intervencion debido a eventos criticos,2167.0
+2020,Diciembre,12,Orientacion al ciudadano sobre lugares y recorridos,4331.0
+2020,Diciembre,12,Otras asistencias viales,4630.0
+2021,Diciembre,12,Desperfectos mecanicos,4083.0
+2021,Diciembre,12,Problemas con neumaticos,1772.0
+2021,Diciembre,12,Falta de combustible,1240.0
+2021,Diciembre,12,Intervencion debido a eventos criticos,1133.0
+2021,Diciembre,12,Orientacion al ciudadano sobre lugares y recorridos,4790.0
+2021,Diciembre,12,Otras asistencias viales,5650.0
+2022,Diciembre,12,Desperfectos mecanicos,3325.0
+2022,Diciembre,12,Problemas con neumaticos,1393.0
+2022,Diciembre,12,Falta de combustible,1133.0
+2022,Diciembre,12,Intervencion debido a eventos criticos,1119.0
+2022,Diciembre,12,Orientacion al ciudadano sobre lugares y recorridos,5149.0
+2022,Diciembre,12,Otras asistencias viales,7177.0
+2023,Diciembre,12,Desperfectos mecanicos,4976.0
+2023,Diciembre,12,Problemas con neumaticos,1928.0
+2023,Diciembre,12,Falta de combustible,1281.0
+2023,Diciembre,12,Intervencion debido a eventos criticos,1554.0
+2023,Diciembre,12,Orientacion al ciudadano sobre lugares y recorridos,9816.0
+2023,Diciembre,12,Otras asistencias viales,12977.0
+2024,Diciembre,12,Desperfectos mecanicos,4601.0
+2024,Diciembre,12,Problemas con neumaticos,1760.0
+2024,Diciembre,12,Falta de combustible,1421.0
+2024,Diciembre,12,Intervencion debido a eventos criticos,754.0
+2024,Diciembre,12,Orientacion al ciudadano sobre lugares y recorridos,32313.0
+2024,Diciembre,12,Otras asistencias viales,79357.0
+2025,Diciembre,12,Desperfectos mecanicos,3092.0
+2025,Diciembre,12,Problemas con neumaticos,1703.0
+2025,Diciembre,12,Falta de combustible,1386.0
+2025,Diciembre,12,Intervencion debido a eventos criticos,1097.0
+2025,Diciembre,12,Orientacion al ciudadano sobre lugares y recorridos,40360.0
+2025,Diciembre,12,Otras asistencias viales,78381.0
